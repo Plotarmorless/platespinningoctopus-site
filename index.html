@@ -8,42 +8,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<style>
-  :root { --teal:#00b4a0; --navy:#080c12; --gold:#e8a020; --ink:#e6e1d6; --muted:#9aa3ad; }
-  * { box-sizing:border-box; }
-  html { scroll-behavior:smooth; }
-  body { margin:0; background:var(--navy); color:var(--ink); font-family:"EB Garamond", Georgia, serif; font-size:1.2rem; line-height:1.7; }
-  a { color:var(--teal); }
-  header.top { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.5rem; border-bottom:1px solid rgba(0,180,160,.25); }
-  .wordmark { font-family:"Cinzel", serif; font-weight:700; letter-spacing:.12em; color:var(--teal); font-size:1rem; text-decoration:none; }
-  .wordmark sup, .mark sup { font-size:.5em; color:var(--gold); }
-  nav a { font-family:"Cinzel", serif; font-size:.8rem; letter-spacing:.1em; color:var(--muted); text-decoration:none; margin-left:1.2rem; }
-  nav a:hover { color:var(--gold); }
-  .hero { text-align:center; padding:5rem 1.5rem 4rem; background:radial-gradient(ellipse at top, rgba(0,180,160,.18), transparent 60%); }
-  .mark { font-family:"Cinzel", serif; font-weight:700; color:var(--teal); letter-spacing:.08em; font-size:clamp(1.5rem, 6vw, 3.4rem); margin:0 0 1rem; word-break:break-word; }
-  .hero h2 { font-family:"Cinzel", serif; font-weight:500; color:var(--gold); font-size:clamp(1.1rem, 3vw, 1.7rem); margin:0 0 .75rem; letter-spacing:.05em; }
-  .hero p { color:var(--muted); margin:0 auto 2rem; max-width:34rem; font-style:italic; }
-  .btn { display:inline-block; font-family:"Cinzel", serif; letter-spacing:.1em; font-size:.9rem; padding:.8rem 1.6rem; border:1px solid var(--gold); color:var(--gold); text-decoration:none; }
-  .btn:hover { background:var(--gold); color:var(--navy); }
-  main { max-width:40rem; margin:0 auto; padding:2rem 1.5rem 4rem; }
-  .eyebrow { font-family:"Cinzel", serif; color:var(--teal); letter-spacing:.15em; font-size:.8rem; text-transform:uppercase; }
-  main h3 { font-family:"Cinzel", serif; color:var(--gold); font-size:1.8rem; margin:.3rem 0 .4rem; font-weight:500; }
-  .byline { color:var(--muted); margin:0 0 2.5rem; }
-  .chapter p { margin:0 0 1.2em; }
-  .chapter p:first-child::first-letter { font-family:"Cinzel", serif; color:var(--teal); font-size:3.2em; float:left; line-height:.85; padding:.08em .1em 0 0; }
-  .end { text-align:center; color:var(--gold); letter-spacing:.6em; margin:2.5rem 0; }
-  section.about { border-top:1px solid rgba(0,180,160,.25); max-width:40rem; margin:0 auto; padding:2.5rem 1.5rem; }
-  section.about h4 { font-family:"Cinzel", serif; color:var(--teal); letter-spacing:.1em; font-weight:500; margin:0 0 .8rem; }
-  footer { text-align:center; color:var(--muted); font-size:.9rem; padding:2rem 1.5rem 3rem; border-top:1px solid rgba(0,180,160,.15); }
-</style>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="top">
-    <a class="wordmark" href="/">PLATESPINNINGOCTOPUS<sup>™</sup></a>
-    <nav><a href="#read">Read</a><a href="#about">About</a></nav>
+    <a class="wordmark" href="index.html"><img src="assets/logo-160.webp" alt="" width="40" height="40">PLATESPINNINGOCTOPUS<sup>™</sup></a>
+    <nav><a href="#read">Read</a><a href="early-drafts/index.html">Early Drafts</a><a href="#about">About</a></nav>
   </header>
 
   <section class="hero">
+    <picture><source srcset="assets/logo-640.webp" type="image/webp"><img class="hero-logo" src="assets/logo-640.png" alt="The PlatespinningOctopus logo: an octopus spinning plates" width="640" height="640"></picture>
     <h1 class="mark">PLATESPINNINGOCTOPUS<sup>™</sup></h1>
     <h2>In the Light of the False Star</h2>
     <p>No safety net. No divine intervention. No plot armor.</p>
@@ -51,9 +27,9 @@
   </section>
 
   <main id="read">
-    <div class="eyebrow">Free to read online</div>
+    <div class="eyebrow">Early Drafts</div>
     <h3>Through the Root Path</h3>
-    <p class="byline">From <em>In the Light of the False Star</em>, by Plotarmorless</p>
+    <p class="byline">From an early draft of <em>In the Light of the False Star</em>, by Plotarmorless</p>
     <article class="chapter">
       <p>The voices tore at him.</p>
       <p>He couldn’t open his eyes, couldn’t move, couldn’t even breathe without feeling the weight of the words. They passed by in a blur, each voice a blade, each phrase a nail driven into his chest.</p>
@@ -99,6 +75,7 @@
       <p>And he was bound to them forever.</p>
     </article>
     <div class="end">✦ ✦ ✦</div>
+    <p class="next"><a href="early-drafts/index.html">More early drafts</a></p>
   </main>
 
   <section class="about" id="about">
